@@ -1,0 +1,1 @@
+<h1 align="center">[[https://aiclass.uici.ac.id/assets/images/preloaders/1.gif?cid=790b7611b655d6cdab9bf3620da847bd76cc7c8352869d15&rid=giphy.gif|alt="Logo OpenSID"|height=100px|width=100px]]<br>Wiki SISTA UICI</h1>
